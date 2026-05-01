@@ -1,0 +1,23 @@
+{
+  "name": "bombaygrocers-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready Playwright scraper for bombaygrocers.ca",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "scrape": "node src/index.js",
+    "postinstall": "playwright install --with-deps chromium"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "fs-extra": "^11.3.1",
+    "p-limit": "^6.2.0",
+    "playwright": "^1.55.0",
+    "uuid": "^11.1.0"
+  }
+}
+
